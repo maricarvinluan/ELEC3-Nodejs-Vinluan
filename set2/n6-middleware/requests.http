@@ -1,0 +1,26 @@
+### GET all students
+GET http://localhost:8000/api/students
+
+### GET single student
+GET http://localhost:8000/api/students/1
+
+### POST - Add student
+POST http://localhost:8000/api/students
+Content-Type: application/json
+
+{
+    "name": "Maricar Untalan Vinluan",
+    "course": "BSIT"
+}
+
+### PUT - Update student
+PUT http://localhost:8000/api/students/4
+Content-Type: application/json
+
+{
+    "name": "Maricar Untalan Vinluan",
+    "course": "BSIT - IV-A"
+}
+
+### DELETE - Remove student
+DELETE http://localhost:8000/api/students/4
